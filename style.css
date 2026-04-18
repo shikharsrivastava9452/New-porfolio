@@ -35,7 +35,7 @@ body {
 }
 
 /* === CUSTOM CURSOR === */
-.cursor {
+/* .cursor {
   position: fixed;
   width: 36px;
   height: 36px;
@@ -46,7 +46,7 @@ body {
   transform: translate(-50%, -50%);
   transition: width 0.25s, height 0.25s, border-color 0.25s, background 0.25s;
   mix-blend-mode: normal;
-}
+} */
 .cursor-dot {
   position: fixed;
   width: 6px;
